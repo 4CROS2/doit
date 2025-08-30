@@ -1,0 +1,5 @@
+package com.crossdev.doit.doit
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
